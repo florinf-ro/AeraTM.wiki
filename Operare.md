@@ -1,4 +1,4 @@
-# 4.Operare
+# Operare
 Dispozitivul NemoTM este un echipament de presiune pozitiva necesar personalului medical din zone contaminate. Presiunea pozitiva este asigurata prin control electronic cu senzori de presiune si alarmarea purtatorului la pierderea presiunii pozitive din casca. 
 Alimentarea componentelor electronice se face printr-un set de acumulatori off-the-shelf de PowerTools, dimensionati pentru operarea continua timp de minim 4h la un necesar mediu spre ridicat de flux de aer, asigurandu-se astfel si redundanta la descarcare sau defectare.
 Alaturi de controlul automat, dispozitivul NemoTM este prevazut cu un potentiometru care va permite personalului medical sa mareasca si sa coboare debitul de aer atunci cand situatia o cere, dar nu va putea cobora fluxul de aer sub valoarea de referinta calculata de controller ca minim pentru mentinerea presiunii pozitive.
