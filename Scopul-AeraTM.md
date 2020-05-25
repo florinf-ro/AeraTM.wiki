@@ -22,6 +22,7 @@ O a treia serie de cerinte sunt cele obiective ce deriva din situatia reala intr
  * Un design modular care permite inlocuirea unor peiese intr-o varietate mare de optiuni
  * Folosirea cat mai multor componente usor de gasit pe piata locala, atat pe rafturile magazinelor cat si in depozite sau in piata 2nd hand, multe produse putand fi dezmembrate sau folosite direct pentru scopul desemnat
  * Apelarea la o filosofie de proiectare Open Source prin partajarea gratuita a tuturor elementelor ce compun proiectul, de la documentatia tehnica la cea operationala si la cea de omologare, culegerea de informatii din teren si procesarea acestora inspre imbunatatirea sistemului
+ * Utilizarea resurselor de productie distribuita locale: ateliere de prototipare, FAB-LAB-uri, detinatorii de imprimante 3D/Laser Cuttere/Freze CNC, atelierele de croitorie, etc. 
 
 #3. Referinte
 
