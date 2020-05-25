@@ -27,6 +27,7 @@ O a treia serie de cerinte sunt cele obiective ce deriva din situatia reala intr
 
 _https://www.osha.gov/pls/oshaweb/owadisp.show_document?p_id=12716&p_table=STANDARDS_
 > High efficiency particulate air (HEPA) filter means a filter that is at least 99.97% efficient in removing monodisperse particles of 0.3 micrometers in diameter. The equivalent NIOSH 42 CFR 84 particulate filters are the N100, R100, and P100 filters.
+
 _https://www.ncbi.nlm.nih.gov/books/NBK294223/_
 > 1. Minimum airflow rate: A tight-fitting PAPR must provide a constant airflow of 115 liters per minute; a loose-fitting PAPR must provide 170 liters per minute.
 > 2. Maximal operation flow rate: Tests are done for 4 hours of continuous operation with the given PAPR being set for maximal operational flow, which could be up to 250 liters per minute.
