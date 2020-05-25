@@ -1,0 +1,1 @@
+# Parametrii monitorizati & Alarme
