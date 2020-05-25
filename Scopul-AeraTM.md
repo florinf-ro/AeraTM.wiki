@@ -3,7 +3,7 @@ Scopul proiectului NemoTM este de a dezvolta un echipament acceptabil din punct 
 
 Acest echipament PAPR (Positive Air Pressure Respirator) nu va fi un aparat certificat conform standardelor industriei medicale, oferind o protectie suplimentara fata de mastile chirurgicale, cu beneficiul unui confort marit pe durata unei ture in in zona rosie.
 
-### NOTA: acest dispozitiv a fost cerut de catre personalul medical din spitalele care vor opera cu pacienti COVID-19, implementarea fiind in concordanta cu cerintele acestora.
+### NOTA: acest dispozitiv a fost cerut de catre personalul medical din spitalele care opereaza cu pacienti COVID-19, implementarea fiind in concordanta cu cerintele acestora.
 
 # 2.Cerinte
 Cerintele pentru AeraTM au venit in primul rand din partea personalului medical care are contact cu pacinetii infectiati cu COVID19 din spitalele desemnate pentru a interna si trata acesti pacienti. Cerintele din partea acestora sunt urmatoarele:
