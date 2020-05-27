@@ -7,5 +7,5 @@ AeraTM Wiki will be officially provided in two languages, Romanian and English b
 
 GitHub issues page is being used for AeraTM development, especially in regards to flaws and enhancements. We have a very strict policy regarding that, as GitHub is not a general support channel, it's dedicated exclusively to AeraTM development. All contributors should be familiar or should familiarize themselves with how GitHub works and they are welcomed to the AeraTm Team. 
 
-![AeraTM Evolution](PR/AeraTM-Evolution_InitialMockup.png)
+
 
