@@ -17,7 +17,7 @@ O a treia serie de cerinte sunt cele obiective ce deriva din situatia reala intr
  * Apelarea la o filosofie de proiectare Open Source prin partajarea gratuita a tuturor elementelor ce compun proiectul, de la documentatia tehnica la cea operationala si la cea de omologare, culegerea de informatii din teren si procesarea acestora inspre imbunatatirea sistemului
  * Utilizarea resurselor de productie distribuita locale: ateliere de prototipare, FAB-LAB-uri, detinatorii de imprimante 3D/Laser Cuttere/Freze CNC, atelierele de croitorie, etc. 
 
-# 3. Referinte
+# Referinte
 
 _https://www.osha.gov/pls/oshaweb/owadisp.show_document?p_id=12716&p_table=STANDARDS_
 > High efficiency particulate air (HEPA) filter means a filter that is at least 99.97% efficient in removing monodisperse particles of 0.3 micrometers in diameter. The equivalent NIOSH 42 CFR 84 particulate filters are the N100, R100, and P100 filters.
