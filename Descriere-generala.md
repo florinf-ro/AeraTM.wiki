@@ -1,8 +1,14 @@
 # Descriere generala
-Dispozitivul NemoTM se bazeaza pe o filtrare a aerului in doua etape:
-Pre-filtrare cu filtru HEPA14
-Post-filtrare cu filtre B/V (Bacteriologic / Biologic) de tip HME.
-El se compune din generatorul de aer, tubulatura de livrare si casca din material textil. Functionarea unui echipament medical de tip PAPR presupune livrarea intr-o casca purtata de personalul medical a aerului filtrat la o presiune care depaseste presiunea atmosferica a aerului din afara acestei casti, astfel incat sa nu existe posibilitatea infiltrarii in casca a aerului posibil contaminat din exterior.
+Dispozitivul AeraTM se bazeaza pe o filtrare a aerului in doua etape:
+1. Pre-filtrare cu filtru HEPA14
+2. Post-filtrare cu filtre B/V (Bacteriologic / Biologic) de tip HME.
+
+El se compune din:
+ 1. unitatea de filtrare a aerului,
+ 2. tubulatura de livrare si
+ 3. casca din material textil.
+
+Functionarea unui echipament medical de tip PAPR presupune livrarea intr-o casca purtata de personalul medical a aerului filtrat, la o presiune care depaseste presiunea atmosferica a aerului din afara acestei casti, astfel incat sa nu existe posibilitatea infiltrarii in casca a aerului posibil contaminat din exterior.
 
 Avantajele fata de sisteme de protectie similare (ochelari, masca) sunt:
 * Sanse mai mari de protectie datorita unui aer filtrat
