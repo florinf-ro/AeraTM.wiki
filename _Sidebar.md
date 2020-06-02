@@ -25,7 +25,7 @@ ___
 * [Standarde / Referinte][standarde---referinte]
 * [Glosar][glosar]
 ___
-> ### Continutul Repo
+> ### Continut Repo
 * [Unitatea de er Filtrat][aeraTM_air-unit]
 * [Casca Textila][aeraTM_textileHood]
 * [Componentele Electronice][aeraTM_electronics]
