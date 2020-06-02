@@ -28,12 +28,13 @@ Nota2: pentru definirea cerintelor de mai sus s-a luat in calcul inputul de la d
 
 ### 2.Pompa de aer 12V
 
-
+![Pompa de Aer pentru umflat saltele 12V](../raw/master/Documentation/images/MattressInflatingAirPump-12V78W.jpg)
 
 In lipsa unei solutii specifice, realizate la comanda, pompa de aer aleasa pentru prototip este de tip suflanta pentru produse gonflabile, atat ventilatorul centrifugal al acestui device cat si motorul avand o dimensiune potrivita pentru acest proiect. Pentru a asigura autonomie spatiala a fost aleasa o pompa care functioneaza la 12V, energia necesara fiind asigurata prin acumulatori.
 
 ### 3.Post-filtrare cu filtru HME B/V din industria medicala
 
+![Filtru Baterial/Viral de tip HME](../raw/master/Documentation/images/HME-BV-Filter.jpg)
 
 Elementul final al ansamblului de filtrare este reprezentat printr-un filtru HME numit filtru Bacteriologic/Virusologic (B/V) specific vetilatoarelor din mediile de spital contaminate biologic. Acesta este destinat sa retina virusii si/sau bacteriile are au dimensiuni mai mici decat poate retine un filtru HEPA, avand o eficienta de 99.999%. Din considerente de siguranta, pozitia acestui filtru a fost aleasa astfel incat sa fie cat mai aproape de locul unde este necesara livrarea aerului ultra-purificat, respectiv in casca textila purtata de personalul medical. Aceasta pozitionare elimina si riscul ca pe traseul aerului sa se infiltreze aer contaminat (ex prin efect venturi ne-intentionat).
 
