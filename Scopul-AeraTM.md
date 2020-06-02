@@ -3,5 +3,6 @@ Scopul proiectului AeraTM este de a dezvolta un echipament acceptabil din punct 
 
 Acest echipament PAPR (Positive Air Pressure Respirator) va fi un aparat certificabil dupa standardele specifice situatiilor de "stare de urgenta", declarate la nivel national sau regional de administratia centrala, oferind o protectie suplimentara fata de mastile chirurgicale si beneficiul unui confort marit pe durata unei ture de lucru in zona rosie.
 
-### NOTA: acest dispozitiv a fost cerut de catre personalul medical din spitalele care opereaza cu pacienti COVID-19, implementarea fiind in concordanta cu cerintele acestora.
+### NOTA: acest dispozitiv a fost cerut de catre personalul medical din spitalele care opereaza cu pacienti COVID-19, implementarea fiind in concordanta cu [cerintele] acestora.
 
+[cerintele]: https://github.com/florinf-ro/AeraTM/wiki/Cerinte
