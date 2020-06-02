@@ -7,9 +7,9 @@ ___
 * [Descriere generala][descriere-generala]
 
 > ### Componente
-* [Generatorul de Aer Filtrat][generatorul-de-aer-filtrat]
-* [Furtun-de-aer-si-Conectori][furtun-de-aer-si-conectori]
-* [Casca Textila][casca-textila]
+> * [Generatorul de Aer Filtrat][generatorul-de-aer-filtrat]
+> * [Furtun-de-aer-si-Conectori][furtun-de-aer-si-conectori]
+> * [Casca Textila][casca-textila]
 
 > ### Functionalitate
 * [Alimentare si Electronica de Control][alimentare-si-electronica-de-control]
