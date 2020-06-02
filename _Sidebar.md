@@ -1,8 +1,8 @@
-# My menu
+# AeraTM
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Scopul AeraTM][Scopul-AeraTM]
+* [Descriere generala][Descriere-generala]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/florinf-ro/AeraTM/wiki
+[Scopul-AeraTM]: https://github.com/florinf-ro/AeraTM/wiki/Scopul-AeraTM
+[Descriere-generala]: https://github.com/florinf-ro/AeraTM/wiki/Descriere-generala
