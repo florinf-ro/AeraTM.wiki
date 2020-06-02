@@ -4,14 +4,15 @@ Generatorul de aer este compus din:
 1. Prefiltrare cu filtru HEPA14
 2. Pompa de aer sau Ventilatoare Centrifugale care opereaza la 12V
 3. Carcasa din material plastic tubular
-4. Post-filtrare cu filtre HME B/V din industria medicala
-5. Curea si elemente de prindere a generatorului la curea. 
+4. Furtun de iesire de tip medical si furtun exterior de protectie
+5. Post-filtrare cu filtre HME B/V din industria medicala
+6. Curea si elemente de prindere a generatorului la curea. 
 
 Pentru ca destinatia acestui echipament este mediul spitalicesc in conditii de criza, echipamentul generator de aer filtrat se vrea cat mai simplu si compus din elemente usor de procurat, de preferinta off-the-shelf. 
 
 ### 1.Prefiltrare cu filtru HEPA
 
-
+![Custom CleanRoom-Made HEPA14 Filter](../raw/master/Documentation/images/Custom-CleanroomMade-HEPA14-Filters.jpg)
 
 NOTA: In lipsa unei solutii destinate mediului spitalicesc, respectiv filtre produse in mediu steril, se pot folosi filtre de tip cartus din industria Auto sau a Purificatoarelor de aer destinate locuintelor rezidentiale, fie H13 fie, de preferinta, H14.
 
