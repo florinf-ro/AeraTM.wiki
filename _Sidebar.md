@@ -6,30 +6,30 @@ ___
 * [Cerinte][cerinte]
 * [Descriere generala][descriere-generala]
 ___
-### Componente
+> ### Componente
 * [Generatorul de Aer Filtrat][generatorul-de-aer-filtrat]
 * [Furtun-de-aer-si-Conectori][furtun-de-aer-si-conectori]
 * [Casca Textila][casca-textila]
 ___
-### Functionalitate
+> ### Functionalitate
 * [Alimentare si Electronica de Control][alimentare-si-electronica-de-control]
 * [Parametrii monitorizati & Alarme][parametrii-monitorizati-&-alarme]
 * [Interfata cu utilizatorul][interfata-cu-utilizatorul]
 ___
-### Operational
+> ### Operational
 * [Asamblare][asamblare]
 * [Operare][operare]
 * [Sterilizare][sterilizare]
 ___
-### Documentare
+> ### Documentare
 * [Standarde / Referinte][standarde---referinte]
 * [Glosar][glosar]
 ___
-### Continutul Repository-ului
+> ### Continutul Repository-ului
 * [Unitatea de er Filtrat][aeraTM_air-unit]
-*[Casca Textila][aeraTM_textileHood]
-*[Componentele Electronice][aeraTM_electronics]
-*[Logica / Software][aeraTM_software]
+* [Casca Textila][aeraTM_textileHood]
+* [Componentele Electronice][aeraTM_electronics]
+* [Logica / Software][aeraTM_software]
 
 [aeraTM_textileHood]: https://github.com/florinf-ro/AeraTM/tree/master/AeraTM_TextileHood
 [aeraTM_software]: https://github.com/florinf-ro/AeraTM/tree/master/AeraTM_Software
