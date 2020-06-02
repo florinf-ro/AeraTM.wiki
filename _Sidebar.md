@@ -5,32 +5,32 @@ ___
 * [Scopul AeraTM][scopul-AeraTM]
 * [Cerinte][cerinte]
 * [Descriere generala][descriere-generala]
-
+___
 > ### Componente
-> * [Generatorul de Aer Filtrat][generatorul-de-aer-filtrat]
-> * [Furtun-de-aer-si-Conectori][furtun-de-aer-si-conectori]
-> * [Casca Textila][casca-textila]
-
+* [Generatorul de Aer Filtrat][generatorul-de-aer-filtrat]
+* [Furtun-de-aer-si-Conectori][furtun-de-aer-si-conectori]
+* [Casca Textila][casca-textila]
+___
 > ### Functionalitate
 * [Alimentare si Electronica de Control][alimentare-si-electronica-de-control]
 * [Parametrii monitorizati & Alarme][parametrii-monitorizati-&-alarme]
 * [Interfata cu utilizatorul][interfata-cu-utilizatorul]
-
+___
 > ### Operational
 * [Asamblare][asamblare]
 * [Operare][operare]
 * [Sterilizare][sterilizare]
-
+___
 > ### Documentare
 * [Standarde / Referinte][standarde---referinte]
 * [Glosar][glosar]
-
+___
 > ### Continut Repo
 * [Unitatea de er Filtrat][aeraTM_air-unit]
 * [Casca Textila][aeraTM_textileHood]
 * [Componentele Electronice][aeraTM_electronics]
 * [Logica / Software][aeraTM_software]
-
+___
 [aeraTM_textileHood]: https://github.com/florinf-ro/AeraTM/tree/master/AeraTM_TextileHood
 [aeraTM_software]: https://github.com/florinf-ro/AeraTM/tree/master/AeraTM_Software
 [aeraTM_electronics]: https://github.com/florinf-ro/AeraTM/tree/master/AeraTM_Electronics
