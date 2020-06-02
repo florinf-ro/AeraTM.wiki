@@ -9,7 +9,7 @@ Generatorul de aer este compus din:
 6. Curea si elemente de prindere a generatorului la curea. 
 
 Pentru ca destinatia acestui echipament este mediul spitalicesc in conditii de criza, echipamentul generator de aer filtrat se vrea cat mai simplu si compus din elemente usor de procurat, de preferinta off-the-shelf. 
-
+___
 ### 1.Prefiltrare cu filtru HEPA
 
 ![Custom CleanRoom-Made HEPA14 Filter](../raw/master/Documentation/images/Custom-CleanroomMade-HEPA14-Filters.jpg)
@@ -25,13 +25,13 @@ Filtrul folosit la aceasta versiune a unitatii de aer AeraTM are urmatoarele car
 Nota1: In lipsa unei solutii de filtrare de tip cilindric, se pot incerca variante de realizare de filtre plane la comanda, care sa respecte aceste cerinte. Spre exemplu, unii producatori pot realiza dimensiuni rectangulare care se pot introduce similar cartusului cilindric, exemplul din imaginea de mai sus fiind un astfel de filtru realizat la comanda, cu dimensiunea de 103x103x30mm.
 
 Nota2: pentru definirea cerintelor de mai sus s-a luat in calcul inputul de la doctori si anestezisti din spitalele din Timisoara, elemente de ergonomie dictate de greutate, purtare indelungata, autonomie, care au decis forma generatorului de aer si dimensiunile acestuia, pe cand dimensionarea filtrului HEPA de tip H14 a luat in calcul existenta unui post-filtru Bacterial/Viral specific ventilatoarelor din spitale, care, conform specificatiilor, are o eficienta de 99.999%, cu o durata de functionare in regim de ventilator de 4-6 saptamani sau pana se decide inlocuirea acestuia la inspectia vizuala, precum si a unei limitari a eficientei filtrelor HEPA la retinerea particulelor atunci cand viteza de absorbtie este mai mare de 2cm/s. In produsul nostru, filtrul HEPA protejeaza atat pompa de aer impotriva dezvoltarii coloniilor bacteriene in rotor si furtun, cat si filtrul BV pentru a-i prelungi acestuia viata pana la inlocuire.   
-
+___
 ### 2.Pompa de aer 12V
 
 ![Pompa de Aer pentru umflat saltele 12V](../raw/master/Documentation/images/MattressInflatingAirPump-12V78W.jpg)
 
 In lipsa unei solutii specifice, realizate la comanda, pompa de aer aleasa pentru prototip este de tip suflanta pentru produse gonflabile, atat ventilatorul centrifugal al acestui device cat si motorul avand o dimensiune potrivita pentru acest proiect. Pentru a asigura autonomie spatiala a fost aleasa o pompa care functioneaza la 12V, energia necesara fiind asigurata prin acumulatori.
-
+___
 ### 3.Post-filtrare cu filtru HME B/V din industria medicala
 
 ![Filtru Baterial/Viral de tip HME](../raw/master/Documentation/images/HME-BV-Filter.jpg)
