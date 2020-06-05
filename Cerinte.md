@@ -1,5 +1,5 @@
 # Cerinte
-Cerintele pentru AeraTM au venit in primul rand din partea personalului medical care are contact cu pacinetii infectiati cu COVID19 din spitalele desemnate pentru a interna si trata acesti pacienti. Cerintele din partea acestora sunt urmatoarele:
+Cerintele pentru AeraTM au venit in primul rand din partea personalului medical care are contact cu pacinetii infectati cu COVID19 din spitalele desemnate pentru a interna si trata acesti pacienti. Cerintele din partea acestora sunt urmatoarele:
 >  * Filtru HEPA H14 de pre-filtrare pentru particulele mai mari de 3 microni pana la 99.995% (conform Wikipedia)
 >  * Filtru post-filtrare de tip HME/BV de uz medical pentru o filtrare de tip viral sau bacterian pana la 99.999% (difera in funtie de producator)
 >  * Timp de operare de minimum 4h conform unei ture de lucru din zona rosie
